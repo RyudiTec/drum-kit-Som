@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url('img/foto1.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 100vw;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.title{
+    color: #ffcc00;
+    margin: 15vh auto 40px;
+    font-size: calc(4vw + 20px);
+    letter-spacing: 5px;
+    text-shadow: 0 0 15px black;
+}
+
+
+.container{
+    width: 90vw;
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.key{
+    width: 90px;
+    height: 90px;
+    background: linear-gradient(145deg, #111, #000);
+    border-radius: 12px;
+    border: 2px solid #444;
+    cursor: pointer;
+    user-select: none;
+
+   
+    color: transparent;
+    font-size: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s;
+    position: relative;
+}
+
+
+
+.key::after{
+    content: "";
+    width: 18px;
+    height: 18px;
+    background: #ffcc00;
+    border-radius: 50%;
+    opacity: 0.4;
+    box-shadow: 0 0 10px #ffcc00;
+}
+
+
+.active{
+    transform: scale(1.15);
+    border-color: #ffcc00;
+    box-shadow: 0 0 25px #ffcc00;
+}
+
+.active::after{
+    opacity: 1;
+    box-shadow: 0 0 25px #ffcc00;
+}
